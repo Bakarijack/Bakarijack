@@ -17,7 +17,7 @@
 <!-- Connect -->
 ## Connect
 
-Feel free to connect with me on LinkedIn, follow me on GitHub, or reach out via email.
+Feel free to connect with me.
 
 | Twitter | Email | Instagram | LinkedIn | GitHub |
 | --- | --- | --- | --- | --- |
