@@ -13,10 +13,6 @@
   <img height="200" width="80%" src="http://github-readme-streak-stats.herokuapp.com?user=Bakarijack&theme=dark&background=000000" />
 </div>
 
-
-<!-- Connect -->
-## Connect
-
 Feel free to connect with me.
 
 | Twitter | Email | Instagram | LinkedIn | GitHub |
