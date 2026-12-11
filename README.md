@@ -13,7 +13,7 @@
   <img height="200" width="80%" src="http://github-readme-streak-stats.herokuapp.com?user=Bakarijack&theme=dark&background=000000" />
 </div>
 
-Feel free to connect with me.
+Feel free to connect
 
 | Twitter | Email | Instagram | LinkedIn | GitHub |
 | --- | --- | --- | --- | --- |
