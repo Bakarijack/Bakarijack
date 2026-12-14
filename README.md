@@ -13,8 +13,6 @@
   <img height="200" width="80%" src="http://github-readme-streak-stats.herokuapp.com?user=Bakarijack&theme=dark&background=000000" />
 </div>
 
-Feel free to connect
-
 | Twitter | Email | Instagram | LinkedIn | GitHub |
 | --- | --- | --- | --- | --- |
 | [![Kenan Gain](https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fx.com%2Fgain_kenan&subtitle=@BakariKilu&size=square)](https://x.com/BakariKilu) | [![knightgamer87](https://bentos.jkominovic.dev//api/v1/bento-cards?url=bakarikilu.media@gmail.com&subtitle=bakarikilu.media@gmail.com&size=square)](mailto:bakarikilu.media@gmail.com) | [![knightgamer87](https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.instagram.com%2Fknightgamer87%2F&subtitle=@bakari_kilu&size=square)]([https://www.instagram.com/knightgamer87/](https://www.instagram.com/bakari_kilu?igsh=YzljYTk1ODg3Zg==)) | [![Kenan Gain](https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fkenan-gain-33048518a%2F&subtitle=@Bakari+Kilu&size=square)](https://www.linkedin.com/in/bakari-kilu-3a9485233) | [![Kenan Gain](https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fgithub.com%2FKenanGain&subtitle=%2FKenan+Gain&subtitle=@Bakarijack&size=square)](https://github.com/Bakarijack) |
